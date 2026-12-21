@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 124" width="360" height="124" role="img" aria-label="Harshan Seliyan signature, drawn stroke by stroke">
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="340" y2="0"><stop offset="0" stop-color="#9D8CFF"/><stop offset="1" stop-color="#68A7FF"/></linearGradient></defs>
+<g fill="none" stroke="url(#g)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26 92 C30 62 38 34 48 20 C54 13 56 22 54 36 C52 54 46 78 44 94 M42 64 C62 54 86 50 106 52 C116 53 110 64 102 82 C100 88 104 92 110 86 C120 72 128 62 134 66 C140 70 130 86 136 86 C144 86 150 66 158 66 C164 66 156 84 164 84 C174 84 180 62 190 64 C198 66 190 82 200 82 C210 82 216 64 224 66 C232 68 228 82 240 78 C254 72 268 56 280 60" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="1;0;0;1" keyTimes="0;.42;.9;1" dur="9s" repeatCount="indefinite"/></path>
+<path d="M16 106 C90 98 200 114 330 100" pathLength="1" stroke-width="1.6" stroke-dasharray="1" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;.40;.55;.9;1" dur="9s" repeatCount="indefinite"/></path>
+</g></svg>

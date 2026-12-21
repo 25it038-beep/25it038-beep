@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 560" width="340" height="560" role="img" aria-labelledby="t d">
+<title id="t">Harshan Seliyan identity card</title>
+<desc id="d">A swinging lanyard identity card: Harshan Seliyan, Developer, AI and Software, B.Tech Information Technology, R.M.K. Engineering College.</desc>
+<defs>
+<linearGradient id="strap" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b327a"/><stop offset=".5" stop-color="#5a4bb8"/><stop offset="1" stop-color="#3b327a"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151a2d"/><stop offset="1" stop-color="#090B12"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9D8CFF"/><stop offset="1" stop-color="#68A7FF"/></linearGradient>
+<linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="cc"><rect x="50" y="170" width="240" height="350" rx="20"/></clipPath>
+</defs>
+<g>
+<animateTransform attributeName="transform" type="rotate" values="3.2 170 0;-3.2 170 0;3.2 170 0" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="6.5s" repeatCount="indefinite"/>
+<path d="M118 0 L160 118 L180 118 L222 0 L204 0 L170 96 L136 0Z" fill="url(#strap)"/>
+<path d="M136 0 L170 96 L204 0" fill="none" stroke="#9D8CFF" stroke-opacity=".5"/>
+<text transform="translate(142 22) rotate(68)" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="7" letter-spacing="2" fill="#C9D1D9" opacity=".7">HS AI SOLUTIONS</text>
+<rect x="155" y="112" width="30" height="34" rx="6" fill="#2a2f45" stroke="#858B98" stroke-opacity=".6"/>
+<rect x="163" y="146" width="14" height="24" rx="4" fill="#20243a" stroke="#858B98" stroke-opacity=".6"/>
+<g>
+<animateTransform attributeName="transform" type="rotate" values="-1.6 170 168;1.6 170 168;-1.6 170 168" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="6.5s" begin="-.8s" repeatCount="indefinite"/>
+<rect x="50" y="170" width="240" height="350" rx="20" fill="url(#card)" stroke="url(#edge)" stroke-width="1.4"><animate attributeName="stroke-opacity" values=".55;1;.55" dur="5s" repeatCount="indefinite"/></rect>
+<rect x="144" y="182" width="52" height="8" rx="4" fill="#090B12" stroke="#858B98" stroke-opacity=".5"/>
+<text x="76" y="226" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="3" fill="#9D8CFF">HS AI SOLUTIONS</text>
+<circle cx="170" cy="296" r="46" fill="none" stroke="#9D8CFF" stroke-opacity=".35"/>
+<circle cx="170" cy="296" r="36" fill="#0D1117" stroke="url(#edge)" stroke-width="1.2"/>
+<g><animateTransform attributeName="transform" type="rotate" from="0 170 296" to="360 170 296" dur="24s" repeatCount="indefinite"/><circle cx="170" cy="250" r="3" fill="#68A7FF"/></g>
+<text x="170" y="306" text-anchor="middle" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="26" font-weight="700" letter-spacing="2" fill="url(#edge)">HS</text>
+<text x="170" y="370" text-anchor="middle" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="27" font-weight="700" letter-spacing="1" fill="#E8ECF4">Harshan</text>
+<text x="170" y="400" text-anchor="middle" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="27" font-weight="700" letter-spacing="1" fill="#E8ECF4">Seliyan</text>
+<text x="170" y="424" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="2" fill="#858B98">DEVELOPER · AI &amp; SOFTWARE</text>
+<rect x="92.0" y="440" width="1" height="22" fill="#C9D1D9" opacity=".55"/><rect x="96.2" y="440" width="2" height="22" fill="#C9D1D9" opacity=".55"/><rect x="100.4" y="440" width="3" height="22" fill="#C9D1D9" opacity=".55"/><rect x="104.6" y="440" width="1" height="22" fill="#C9D1D9" opacity=".55"/><rect x="108.8" y="440" width="2" height="22" fill="#C9D1D9" opacity=".55"/><rect x="113.0" y="440" width="3" height="22" fill="#C9D1D9" opacity=".55"/><rect x="117.2" y="440" width="1" height="22" fill="#C9D1D9" opacity=".55"/><rect x="121.4" y="440" width="2" height="22" fill="#C9D1D9" opacity=".55"/><rect x="125.6" y="440" width="3" height="22" fill="#C9D1D9" opacity=".55"/><rect x="129.8" y="440" width="1" height="22" fill="#C9D1D9" opacity=".55"/><rect x="134.0" y="440" width="2" height="22" fill="#C9D1D9" opacity=".55"/><rect x="138.2" y="440" width="3" height="22" fill="#C9D1D9" opacity=".55"/><rect x="142.4" y="440" width="1" height="22" fill="#C9D1D9" opacity=".55"/><rect x="146.6" y="440" width="2" height="22" fill="#C9D1D9" opacity=".55"/><rect x="150.8" y="440" width="3" height="22" fill="#C9D1D9" opacity=".55"/><rect x="155.0" y="440" width="1" height="22" fill="#C9D1D9" opacity=".55"/><rect x="159.2" y="440" width="2" height="22" fill="#C9D1D9" opacity=".55"/><rect x="163.4" y="440" width="3" height="22" fill="#C9D1D9" opacity=".55"/><rect x="167.6" y="440" width="1" height="22" fill="#C9D1D9" opacity=".55"/><rect x="171.8" y="440" width="2" height="22" fill="#C9D1D9" opacity=".55"/><rect x="176.0" y="440" width="3" height="22" fill="#C9D1D9" opacity=".55"/><rect x="180.2" y="440" width="1" height="22" fill="#C9D1D9" opacity=".55"/><rect x="184.4" y="440" width="2" height="22" fill="#C9D1D9" opacity=".55"/><rect x="188.6" y="440" width="3" height="22" fill="#C9D1D9" opacity=".55"/><rect x="192.8" y="440" width="1" height="22" fill="#C9D1D9" opacity=".55"/><rect x="197.0" y="440" width="2" height="22" fill="#C9D1D9" opacity=".55"/><rect x="201.2" y="440" width="3" height="22" fill="#C9D1D9" opacity=".55"/><rect x="205.4" y="440" width="1" height="22" fill="#C9D1D9" opacity=".55"/><rect x="209.6" y="440" width="2" height="22" fill="#C9D1D9" opacity=".55"/><rect x="213.8" y="440" width="3" height="22" fill="#C9D1D9" opacity=".55"/>
+<text x="170" y="486" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" letter-spacing="1.5" fill="#858B98">B.TECH IT · R.M.K. ENGINEERING COLLEGE</text>
+<text x="170" y="503" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="7.5" letter-spacing="3" fill="#9D8CFF">BUILD WITH PURPOSE</text>
+<g clip-path="url(#cc)"><rect x="-120" y="150" width="90" height="400" fill="url(#sweep)" transform="rotate(18 170 345)"><animate attributeName="x" values="-120;380" dur="7s" repeatCount="indefinite"/></rect></g>
+</g>
+</g>
+</svg>

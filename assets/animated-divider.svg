@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 28" width="1280" height="28" role="img" aria-label="Section divider">
+<defs><linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9D8CFF" stop-opacity="0"/><stop offset=".5" stop-color="#9D8CFF" stop-opacity=".55"/><stop offset="1" stop-color="#68A7FF" stop-opacity="0"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#68A7FF" stop-opacity="0"/><stop offset=".5" stop-color="#68A7FF"/><stop offset="1" stop-color="#9D8CFF" stop-opacity="0"/></linearGradient></defs>
+<rect x="0" y="13" width="1280" height="1" fill="url(#l)"/>
+<rect x="-260" y="12" width="260" height="3" rx="1.5" fill="url(#s)"><animate attributeName="x" values="-260;1280" dur="6s" repeatCount="indefinite"/></rect>
+<path d="M640 6 L648 14 L640 22 L632 14Z" fill="none" stroke="#9D8CFF" stroke-opacity=".8"><animate attributeName="stroke-opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/></path>
+<circle cx="640" cy="14" r="1.8" fill="#9D8CFF"/>
+</svg>
