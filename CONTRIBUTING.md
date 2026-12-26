@@ -35,9 +35,9 @@ Thank you for collaborating on this GitHub profile repository! This guide docume
    cd 25it038-beep
    git checkout -b <your-branch-name>
    ```
-2. Verify that all relative `./assets/...` paths referenced in `README.md` exist on disk.
+2. Verify that all relative `./assets/...` paths referenced in `README.md` exist on disk and that all internal `#...` section anchors resolve to matching headings.
 3. Confirm that all `<picture>`, `<table>`, and `<div>` tags remain balanced and render cleanly in both light and dark modes.
-4. Open a Pull Request against `main` describing the changes and validation performed.
+4. Open a Pull Request against `main` describing the changes and validation performed (see the **Open Source &amp; Collaboration** section in `README.md`).
 
 ## SVG Accessibility &amp; Alt-Text Guidance
 
